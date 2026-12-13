@@ -1,4 +1,6 @@
 <div align="center">
+  
+##本项目已适配StarPro
 
 <img src="assets/branding/app_icon.png" width="120" alt="我爱看">
 
